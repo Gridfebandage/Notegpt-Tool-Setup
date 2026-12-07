@@ -1,0 +1,25 @@
+{
+  "repo": "notegpt-tool-setup",
+  "product": "Notegpt",
+  "kind": "ai",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-ai-19",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "notegpt",
+    "notegpt-windows",
+    "youtube-ai",
+    "summarizer-ai",
+    "productivity-ai",
+    "ai-desktop",
+    "llm-tools",
+    "windows-tools",
+    "desktop-package",
+    "windows-11"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Notegpt Windows Setup",
+  "preview_image": "banner.png"
+}
